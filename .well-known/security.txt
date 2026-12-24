@@ -1,4 +1,4 @@
 Contact: mailto:info@intreccidicarta.com
-Expires: 2027-12-04T21:16:55.000Z
+Expires: 2027-12-24T10:34:53.000Z
 Preferred-Languages: it, en
 Canonical: https://intreccidicarta.com/.well-known/security.txt
